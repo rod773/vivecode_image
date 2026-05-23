@@ -12,19 +12,19 @@ High-resolution realistic images of **vibe coding** (AI-assisted programming) fo
 
 | Image | Description |
 |-------|------------|
-| 01 | Golden Hour Desk - Developer workspace at sunset |
-| 02 | AI Collaboration - Split-screen AI pair programming |
-| 03 | Holographic Code - Floating code panels |
-| 04 | Macro Keyboard - Mechanical keyboard close-up |
-| 05 | Team Collaboration - Diverse tech team |
-| 06 | Night Coding Session - Late night deep work |
-| 07 | Nature Meets Code - Biophilic workspace |
-| 08 | AI Pair Programming - Futuristic coding setup |
-| 09 | Code to Reality - Holographic UI design |
-| 10 | Future of Coding - AR glasses developer |
+| 01 | Golden Hour Desk - Cursor IDE + Claude 3.7 at sunset |
+| 02 | AI Collaboration - Claude Code + Next.js live preview |
+| 03 | MCP Agent Swarm - Floating MCP server nodes & agent graph |
+| 04 | Macro Keyboard - Bolt.new / v0.dev generation in bokeh |
+| 05 | Team Vibe-Coding - Replit Agent team collaboration |
+| 06 | Night Coding Session - Cursor Copilot++ & Zed AI |
+| 07 | Nature Meets Code - Lovable.dev in a zen conservatory |
+| 08 | AI Pair Programming - Claude Code + Cursor Composer + live preview |
+| 09 | Prompt to Production - v0.dev transforming into 3D dashboard |
+| 10 | Future of Coding - Apple Vision Pro spatial coding 2025+ |
 
 > [!NOTE]
-> Images 02-10 are generated. Image 01 requires re-generation when Pollinations API rate limit resets.
+> All prompts were refreshed for 2025 with modern AI tools (Cursor, Claude Code, v0, Bolt, Lovable, Replit Agent, MCP).
 
 ## 🎯 LinkedIn Cover Dimensions
 
@@ -110,9 +110,12 @@ All 10 prompts are documented in [`PROMPTS.md`](PROMPTS.md). Each prompt is care
 ### Example Prompt
 ```
 Ultra-realistic wide panoramic photograph of a modern creative developer's desk at golden hour.
-A sleek curved ultrawide monitor dominates the scene, glowing with colorful syntax-highlighted code
-and a subtle pulsing AI-assistant cursor. Ambient LED strip lighting in deep purple and electric blue.
-Cinematic color grading, photorealistic textures, 8K UHD, extremely detailed, masterpiece.
+A sleek 49-inch curved ultrawide monitor dominates the scene, glowing with the Cursor IDE in dark mode:
+vivid syntax-highlighted TypeScript code with purple ghost-text AI predictions streaming from Claude 3.7 Sonnet.
+Ambient LED strip lighting in deep violet and electric cyan washes the textured concrete walls.
+On the matte-black desk sits a custom mechanical keyboard with brass accent weights and a ceramic cup of single-origin pour-over coffee.
+Warm amber sunset light streams through a large industrial sash window.
+Shallow depth of field, cinematic anamorphic color grading, photorealistic material textures, 8K UHD, extremely detailed, masterpiece.
 ```
 
 ## 🔧 Requirements
